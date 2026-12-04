@@ -1,0 +1,8 @@
+geo-verify — GEO Anti-Forgery Measurement Primitives
+Copyright 2026 Shanghai Sasi Information Technology Co., Ltd. (GEOAIOS)
+
+This product includes condition hashing (canonicalization + SHA-256/HMAC),
+the comparability gate (six-factor drift detection, UNJUDGED semantics,
+minimum-sample threshold), and Wilson interval / significance primitives.
+
+Licensed under the Apache License, Version 2.0. See LICENSE for details.
